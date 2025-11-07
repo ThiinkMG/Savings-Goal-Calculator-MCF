@@ -1,0 +1,30 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+
+# Replit-specific
+.replit
+.config
+
+# Test/Debug files
+*.txt
+test*.html
+*.sh
+
+# Environment files
+.env
+.env.local
+
+# Build/Cache
+.vite
+.turbo
+build
+
+# Integration Reports
+WIX_INTEGRATION_SUCCESS_REPORT.md
+
+# Local development files
+.local/
